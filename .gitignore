@@ -5,3 +5,5 @@ code
 bpt.db
 cmake_install.cmake
 Makefile
+perf_input.txt
+file_storage_bpt.db
